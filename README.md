@@ -56,8 +56,8 @@ src/days/03/part1/answer.txt      optional: real answer once AoC accepted it (gi
 Shared code is imported through aliases (`package.json` → `imports`), not relative paths:
 
 ```ts
-import { lines, grid } from '#utils';
 import { ensureInput } from '#lib/aoc.ts';
+import { lines, grid } from '#utils';
 ```
 
 ## 🌋 Challenges

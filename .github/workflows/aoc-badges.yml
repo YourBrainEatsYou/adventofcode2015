@@ -1,8 +1,5 @@
 name: Update AoC Badges
 on:
-  schedule:
-    - cron: '16 6,12,18 1-25 12 *'
-
   workflow_dispatch:
 
   push:
