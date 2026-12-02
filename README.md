@@ -1,8 +1,8 @@
 # 🎄 Advent of Code · TypeScript template
 
-![](https://img.shields.io/badge/day%20📅-1-blue)
-![](https://img.shields.io/badge/days%20completed-0-red)
-![](https://img.shields.io/badge/stars%20⭐-0-yellow)
+![](https://img.shields.io/badge/day%20📅-24-blue)
+![](https://img.shields.io/badge/days%20completed-1-red)
+![](https://img.shields.io/badge/stars%20⭐-2-yellow)
 
 A batteries-included template for [Advent of Code](https://adventofcode.com): one command to scaffold a Day, download its Input, run both Puzzles with timings, and test Examples with vitest in watch mode.
 
