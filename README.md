@@ -4,23 +4,6 @@
 ![](https://img.shields.io/badge/days%20completed-1-red)
 ![](https://img.shields.io/badge/stars%20⭐-2-yellow)
 
-A batteries-included template for [Advent of Code](https://adventofcode.com): one command to scaffold a Day, download its Input, run both Puzzles with timings, and test Examples with vitest in watch mode.
-
-## 🚀 Use this template
-
-1. Click **Use this template** on GitHub (or `gh repo create <name> --template <owner>/adventofcode-template`).
-2. Set the year in `aoc.config.json`.
-3. Follow **Setup** below, then replace this section and the badges' starting values with your own intro.
-
-## 💡 Setup
-
-Requires Node 24+ and pnpm.
-
-```
-pnpm install
-cp .env.example .env   # paste your AoC session cookie as AOC_SESSION
-```
-
 ## 🕹️ Commands
 
 | Command                             | What it does                                      |
@@ -63,5 +46,27 @@ import { lines, grid } from '#utils';
 ## 🌋 Challenges
 
 <!-- days:start -->
+
+### [Day 1: Not Quite Lisp](https://adventofcode.com/2015/day/1)
+
+```zsh
+pnpm solve 1
+```
+
+| Puzzle | Time    |
+| ------ | ------- |
+| 1      | 0.21 ms |
+| 2      | 0.11 ms |
+
+### [Day 2: I Was Told There Would Be No Math](https://adventofcode.com/2015/day/2)
+
+```zsh
+pnpm solve 2
+```
+
+| Puzzle | Time    |
+| ------ | ------- |
+| 1      | 0.22 ms |
+| 2      | 0.34 ms |
 
 <!-- days:end -->
