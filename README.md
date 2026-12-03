@@ -55,7 +55,7 @@ pnpm solve 1
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.20 ms |
+| 1      | 0.19 ms |
 | 2      | 0.11 ms |
 
 ### [Day 2: I Was Told There Would Be No Math](https://adventofcode.com/2015/day/2)
@@ -66,8 +66,19 @@ pnpm solve 2
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.23 ms |
-| 2      | 0.32 ms |
+| 1      | 0.24 ms |
+| 2      | 0.33 ms |
+
+### [Day 3: Perfectly Spherical Houses in a Vacuum](https://adventofcode.com/2015/day/3)
+
+```zsh
+pnpm solve 3
+```
+
+| Puzzle | Time    |
+| ------ | ------- |
+| 1      | 0.98 ms |
+| 2      | 0.99 ms |
 
 ### [Day 5: Doesn&apos;t He Have Intern-Elves For This?](https://adventofcode.com/2015/day/5)
 
@@ -77,7 +88,7 @@ pnpm solve 5
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.48 ms |
+| 1      | 0.47 ms |
 | 2      | 0.68 ms |
 
 <!-- days:end -->
