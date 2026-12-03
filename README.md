@@ -55,7 +55,7 @@ pnpm solve 1
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.21 ms |
+| 1      | 0.20 ms |
 | 2      | 0.11 ms |
 
 ### [Day 2: I Was Told There Would Be No Math](https://adventofcode.com/2015/day/2)
@@ -66,7 +66,18 @@ pnpm solve 2
 
 | Puzzle | Time    |
 | ------ | ------- |
-| 1      | 0.22 ms |
-| 2      | 0.34 ms |
+| 1      | 0.23 ms |
+| 2      | 0.32 ms |
+
+### [Day 5: Doesn&apos;t He Have Intern-Elves For This?](https://adventofcode.com/2015/day/5)
+
+```zsh
+pnpm solve 5
+```
+
+| Puzzle | Time    |
+| ------ | ------- |
+| 1      | 0.48 ms |
+| 2      | 0.68 ms |
 
 <!-- days:end -->
